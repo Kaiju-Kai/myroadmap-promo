@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyRoadMap — Travel Planner</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+            color: #333;
+        }
+        .logo {
+            width: 100px;
+            height: 100px;
+            background: #673AB7;
+            border-radius: 20px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: white;
+        }
+        h1 {
+            color: #673AB7;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        .feature {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        .feature h3 {
+            color: #673AB7;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #673AB7;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background: #4a148c;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo">🗺️</div>
+    <h1>MyRoadMap</h1>
+    <p>Travel Planner with Timeline, Offline Maps, and Reminders</p>
+
+    <div class="features">
+        <div class="feature">
+            <h3>📅 Timeline</h3>
+            <p>Create chronological events with dates, times, and prices</p>
+        </div>
+        <div class="feature">
+            <h3>🗺️ Offline Maps</h3>
+            <p>Download maps for offline use</p>
+        </div>
+        <div class="feature">
+            <h3>🔔 Reminders</h3>
+            <p>Get notified about important events</p>
+        </div>
+        <div class="feature">
+            <h3>📊 Statistics</h3>
+            <p>Track expenses by category</p>
+        </div>
+    </div>
+
+    <a href="https://play.google.com/store/apps/details?id=com.richbunny.my_road_map" class="btn">
+        Download on Google Play
+    </a>
+
+    <p style="margin-top: 40px; color: #666;">
+        Contact: <a href="mailto:support@richbunny.com">support@richbunny.com</a>
+    </p>
+</body>
+</html>
